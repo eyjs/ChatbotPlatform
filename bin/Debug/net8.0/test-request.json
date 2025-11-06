@@ -1,0 +1,10 @@
+{
+  "question": "오늘 일정이 뭐야?",
+  "metadata": {
+    "domain": "convention",
+    "user": {
+      "id": "test_user",
+      "role": "guest"
+    }
+  }
+}

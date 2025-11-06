@@ -1,0 +1,131 @@
+{
+  "hospital": {
+    "name": "ABC 병원",
+    "address": "서울시 강남구 테헤란로 123",
+    "phone": "02-1234-5678",
+    "website": "www.abchospital.com"
+  },
+  "departments": [
+    {
+      "id": "dept_cardiology",
+      "name": "심장내과",
+      "floor": 3,
+      "phone": "02-1234-5680",
+      "hours": "평일 09:00-18:00, 토요일 09:00-13:00",
+      "specialties": [
+        "고혈압",
+        "부정맥",
+        "심근경색",
+        "협심증",
+        "심부전"
+      ]
+    },
+    {
+      "id": "dept_internal",
+      "name": "내과",
+      "floor": 2,
+      "phone": "02-1234-5670",
+      "hours": "평일 09:00-18:00",
+      "specialties": [
+        "당뇨",
+        "갑상선",
+        "소화기 질환"
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doctor_kim",
+      "name": "김의사",
+      "department": "심장내과",
+      "specialty": "심장내과 전문의",
+      "education": "서울대 의대 졸업, 하버드 의대 연수",
+      "schedule": {
+        "monday": "09:00-17:00",
+        "wednesday": "09:00-17:00",
+        "friday": "09:00-17:00"
+      },
+      "languages": ["한국어", "영어"]
+    },
+    {
+      "id": "doctor_lee",
+      "name": "이의사",
+      "department": "내과",
+      "specialty": "내과 전문의",
+      "schedule": {
+        "tuesday": "09:00-17:00",
+        "thursday": "09:00-17:00",
+        "saturday": "09:00-13:00"
+      },
+      "languages": ["한국어"]
+    }
+  ],
+  "patients": [
+    {
+      "id": 201,
+      "name": "박환자",
+      "birthDate": "1965-05-15",
+      "phone": "010-4444-4444",
+      "email": "park@patient.com",
+      "department": "심장내과",
+      "doctor": "김의사",
+      "diagnosis": [
+        "고혈압",
+        "부정맥"
+      ],
+      "medications": [
+        {
+          "name": "혈압약 (아모디핀 5mg)",
+          "dosage": "1일 1회, 아침 식후",
+          "duration": "3개월"
+        },
+        {
+          "name": "항응고제 (와파린 2mg)",
+          "dosage": "1일 1회, 저녁 식후",
+          "duration": "6개월"
+        }
+      ],
+      "medicalRecords": [
+        {
+          "date": "2024-11-01",
+          "procedure": "심전도 검사",
+          "result": "부정맥 소견. 약물 치료 지속 필요.",
+          "doctor": "김의사"
+        },
+        {
+          "date": "2024-10-01",
+          "procedure": "혈압 측정 및 상담",
+          "result": "혈압 140/90. 약 복용 지속.",
+          "doctor": "김의사"
+        }
+      ],
+      "nextAppointment": {
+        "date": "2024-12-01",
+        "time": "10:00",
+        "doctor": "김의사",
+        "purpose": "정기 검진"
+      },
+      "allergies": ["페니실린"],
+      "insuranceType": "국민건강보험"
+    }
+  ],
+  "guidelines": [
+    {
+      "category": "심장질환",
+      "title": "심장질환 자가관리 가이드",
+      "content": "1. 매일 같은 시간에 혈압 측정\n2. 저염식 식단 유지 (하루 소금 5g 이하)\n3. 규칙적인 운동 (주 3회, 30분 이상)\n4. 스트레스 관리\n5. 금연 및 절주\n6. 처방된 약은 정확히 복용\n\n응급 증상:\n- 가슴 통증\n- 호흡 곤란\n- 실신\n→ 즉시 응급실 방문"
+    },
+    {
+      "category": "진료 안내",
+      "title": "진료 예약 및 방문 안내",
+      "content": "예약 방법:\n- 전화: 02-1234-5678 (평일 09:00-18:00)\n- 앱: ABC병원 모바일 앱\n- 웹사이트: www.abchospital.com\n\n준비물:\n- 신분증\n- 건강보험증\n- 진료비\n- 기존 검사 결과지 (있는 경우)\n\n주차:\n- 지하 1-3층\n- 시간당 2,000원\n- 환자 1시간 무료"
+    }
+  ],
+  "facilities": {
+    "parking": "지하 1-3층, 시간당 2000원, 환자 1시간 무료",
+    "cafe": "1층 로비, 07:00-20:00",
+    "pharmacy": "1층, 08:00-19:00",
+    "atm": "1층 로비",
+    "visiting_hours": "14:00-20:00"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "company": {
+    "name": "XYZ 쇼핑몰",
+    "website": "www.xyzshopping.com",
+    "customerService": "1588-1234",
+    "hours": "24시간 운영"
+  },
+  "customers": [
+    {
+      "id": 301,
+      "name": "이고객",
+      "tier": "VIP",
+      "email": "lee@customer.com",
+      "phone": "010-5555-5555",
+      "memberSince": "2022-01-15",
+      "points": 15000,
+      "totalPurchase": 3500000,
+      "address": {
+        "main": "서울시 강남구 테헤란로 456, 101동 1001호",
+        "shipping": "서울시 강남구 테헤란로 456, 101동 1001호"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": 1001,
+      "customerId": 301,
+      "orderDate": "2024-11-01T10:30:00Z",
+      "status": "배송 중",
+      "items": [
+        {
+          "productId": "PROD_001",
+          "productName": "게이밍 노트북 RTX4070",
+          "quantity": 1,
+          "price": 1500000,
+          "options": {
+            "color": "블랙",
+            "storage": "512GB SSD"
+          }
+        }
+      ],
+      "totalAmount": 1500000,
+      "shippingFee": 0,
+      "discount": 50000,
+      "finalAmount": 1450000,
+      "paymentMethod": "신용카드",
+      "trackingNumber": "12345678",
+      "estimatedDelivery": "2024-11-05",
+      "shippingAddress": "서울시 강남구 테헤란로 456, 101동 1001호"
+    },
+    {
+      "orderId": 1002,
+      "customerId": 301,
+      "orderDate": "2024-10-20T15:20:00Z",
+      "status": "배송 완료",
+      "deliveredDate": "2024-10-23T11:30:00Z",
+      "items": [
+        {
+          "productId": "PROD_002",
+          "productName": "기계식 키보드 청축",
+          "quantity": 1,
+          "price": 150000,
+          "options": {
+            "switchType": "청축",
+            "layout": "한영 각인"
+          }
+        }
+      ],
+      "totalAmount": 150000,
+      "shippingFee": 3000,
+      "discount": 0,
+      "finalAmount": 153000,
+      "paymentMethod": "카카오페이",
+      "trackingNumber": "98765432"
+    }
+  ],
+  "products": [
+    {
+      "productId": "PROD_001",
+      "name": "게이밍 노트북 RTX4070",
+      "category": "노트북",
+      "brand": "ASUS ROG",
+      "price": 1500000,
+      "discountRate": 0,
+      "stock": 5,
+      "rating": 4.8,
+      "reviewCount": 127,
+      "specs": {
+        "cpu": "Intel Core i7-13700H",
+        "gpu": "NVIDIA GeForce RTX 4070",
+        "ram": "16GB DDR5",
+        "storage": "512GB NVMe SSD",
+        "display": "15.6인치 FHD 144Hz",
+        "weight": "2.3kg"
+      },
+      "features": [
+        "고성능 게이밍",
+        "RGB 백라이트 키보드",
+        "듀얼 쿨링 시스템"
+      ],
+      "images": [
+        "/images/prod_001_1.jpg",
+        "/images/prod_001_2.jpg"
+      ]
+    },
+    {
+      "productId": "PROD_002",
+      "name": "기계식 키보드 청축",
+      "category": "키보드",
+      "brand": "Leopold",
+      "price": 150000,
+      "discountRate": 10,
+      "stock": 23,
+      "rating": 4.9,
+      "reviewCount": 456,
+      "specs": {
+        "switchType": "체리 MX 청축",
+        "layout": "텐키리스",
+        "connection": "유선 USB-C",
+        "keycap": "PBT 이중사출"
+      },
+      "features": [
+        "타건감 우수",
+        "내구성 높음",
+        "한영 각인"
+      ]
+    },
+    {
+      "productId": "PROD_003",
+      "name": "게이밍 마우스 유선",
+      "category": "마우스",
+      "brand": "Logitech",
+      "price": 89000,
+      "discountRate": 20,
+      "stock": 15,
+      "rating": 4.7,
+      "reviewCount": 234,
+      "specs": {
+        "dpi": "16000 DPI",
+        "sensor": "HERO 센서",
+        "buttons": "6개 프로그래밍 버튼",
+        "weight": "120g"
+      }
+    }
+  ],
+  "policies": {
+    "return": {
+      "title": "반품 정책",
+      "content": "구매일로부터 7일 이내 반품 가능합니다.\n\n조건:\n- 제품 미개봉\n- 상품 택 및 포장 상태 양호\n- 전자제품은 14일 이내 (미개봉 시)\n\n반품 불가:\n- 세일/아울렛 상품\n- 사용 흔적이 있는 상품\n- 고객 변심에 의한 컴퓨터 부품\n\n반품 방법:\n1. 고객센터 전화 (1588-1234)\n2. 마이페이지 > 주문내역 > 반품 신청\n3. 택배 수거 예약\n\n환불:\n- 카드 결제: 3-5 영업일\n- 계좌 이체: 2-3 영업일"
+    },
+    "shipping": {
+      "title": "배송 안내",
+      "content": "배송비:\n- 기본 배송: 3,000원\n- 무료 배송: 30,000원 이상 구매 시\n- 도서산간: 추가 3,000원\n\n배송 기간:\n- 일반 배송: 주문 후 2-3일\n- 익일 배송: 추가 3,000원 (평일 오후 3시 이전 주문)\n- 당일 배송: 서울 지역 한정, 추가 5,000원\n\n배송 조회:\n- 주문 후 12시간 이내 송장번호 발송\n- 마이페이지에서 실시간 조회\n\n부재 시:\n- 경비실 또는 무인택배함\n- 재배송 요청 가능"
+    },
+    "warranty": {
+      "title": "품질 보증",
+      "content": "제조사 보증:\n- 노트북/데스크톱: 1-3년 (제조사별 상이)\n- 주변기기: 1년\n\n초기 불량:\n- 구매 후 7일 이내 교환 가능\n- 증상 확인 후 신품 교환\n\nA/S 센터:\n- 제조사 공식 서비스센터\n- 전국 네트워크 운영"
+    }
+  },
+  "promotions": [
+    {
+      "id": "PROMO_001",
+      "title": "블랙프라이데이 세일",
+      "description": "전 품목 최대 50% 할인",
+      "startDate": "2024-11-24",
+      "endDate": "2024-11-30",
+      "discountRate": "10-50%",
+      "categories": ["노트북", "키보드", "마우스"]
+    }
+  ]
+}

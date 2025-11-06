@@ -1,0 +1,136 @@
+{
+  "conventionId": 1,
+  "title": "2024 해외 워크샵",
+  "startDate": "2024-11-10T00:00:00Z",
+  "endDate": "2024-11-13T00:00:00Z",
+  "location": "제주도 롯데호텔",
+  "description": "연말 팀 빌딩 워크샵 프로그램. 전 직원이 참여하여 팀워크를 강화하고 내년 목표를 수립합니다.",
+  "guests": [
+    {
+      "guestId": 101,
+      "name": "홍길동",
+      "phone": "010-1111-1111",
+      "affiliation": "OOO 주식회사",
+      "department": "개발팀",
+      "position": "팀장",
+      "email": "hong@ooo.com",
+      "groupName": "A그룹",
+      "attributes": {
+        "room": "1203호",
+        "meal": "채식",
+        "tshirt": "XL",
+        "allergy": "없음",
+        "mobility": "정상"
+      }
+    },
+    {
+      "guestId": 102,
+      "name": "김철수",
+      "phone": "010-2222-2222",
+      "affiliation": "OOO 주식회사",
+      "department": "영업팀",
+      "position": "대리",
+      "email": "kim@ooo.com",
+      "groupName": "B그룹",
+      "attributes": {
+        "room": "1204호",
+        "meal": "일반",
+        "tshirt": "L"
+      }
+    },
+    {
+      "guestId": 103,
+      "name": "박영희",
+      "phone": "010-3333-3333",
+      "affiliation": "OOO 주식회사",
+      "department": "마케팅팀",
+      "position": "과장",
+      "email": "park@ooo.com",
+      "groupName": "A그룹",
+      "attributes": {
+        "room": "1205호",
+        "meal": "일반",
+        "tshirt": "M"
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "scheduleId": 201,
+      "title": "조식",
+      "startTime": "2024-11-10T07:30:00Z",
+      "endTime": "2024-11-10T09:00:00Z",
+      "location": "호텔 레스토랑 1층",
+      "description": "뷔페식 조식. 채식 코너 별도 운영.",
+      "assignedGuestIds": [101, 102, 103]
+    },
+    {
+      "scheduleId": 202,
+      "title": "팀 빌딩 워크샵",
+      "startTime": "2024-11-10T10:00:00Z",
+      "endTime": "2024-11-10T12:00:00Z",
+      "location": "컨퍼런스홀 A",
+      "description": "협업 강화 프로그램. A그룹 대상.",
+      "assignedGuestIds": [101, 103]
+    },
+    {
+      "scheduleId": 203,
+      "title": "점심 식사",
+      "startTime": "2024-11-10T12:00:00Z",
+      "endTime": "2024-11-10T13:30:00Z",
+      "location": "호텔 레스토랑 2층",
+      "description": "한식 뷔페",
+      "assignedGuestIds": [101, 102, 103]
+    },
+    {
+      "scheduleId": 204,
+      "title": "영업 전략 회의",
+      "startTime": "2024-11-10T14:00:00Z",
+      "endTime": "2024-11-10T16:00:00Z",
+      "location": "컨퍼런스홀 B",
+      "description": "영업팀 전략 수립 회의. B그룹 대상.",
+      "assignedGuestIds": [102]
+    },
+    {
+      "scheduleId": 205,
+      "title": "자유 시간",
+      "startTime": "2024-11-10T16:00:00Z",
+      "endTime": "2024-11-10T18:00:00Z",
+      "location": "자유",
+      "description": "개인 자유 시간. 호텔 시설 이용 가능.",
+      "assignedGuestIds": [101, 102, 103]
+    },
+    {
+      "scheduleId": 206,
+      "title": "저녁 만찬",
+      "startTime": "2024-11-10T18:30:00Z",
+      "endTime": "2024-11-10T21:00:00Z",
+      "location": "호텔 루프탑 레스토랑",
+      "description": "전체 참석자 만찬. 회사 비전 공유 시간.",
+      "assignedGuestIds": [101, 102, 103]
+    }
+  ],
+  "notices": [
+    {
+      "noticeId": 301,
+      "title": "체크인 안내",
+      "content": "호텔 체크인은 15:00부터 가능합니다.\n프론트에서 명찰과 룸키를 수령하세요.\n\n룸키 분실 시 1만원의 비용이 청구됩니다.",
+      "category": "안내",
+      "publishedAt": "2024-11-01T00:00:00Z"
+    },
+    {
+      "noticeId": 302,
+      "title": "식사 안내",
+      "content": "조식: 07:30-09:00 (1층 레스토랑)\n점심: 12:00-13:30 (2층 레스토랑)\n저녁: 18:30-21:00 (루프탑)\n\n채식 옵션이 필요하신 분은 사전에 신청하셨는지 확인하세요.",
+      "category": "식사",
+      "publishedAt": "2024-11-02T00:00:00Z"
+    },
+    {
+      "noticeId": 303,
+      "title": "긴급 연락처",
+      "content": "행사 진행 관련 문의: 010-9999-9999 (총무팀 최민수)\n의료 긴급 상황: 호텔 프론트 (내선 0번)\n\n응급 상황 발생 시 즉시 연락 바랍니다.",
+      "category": "긴급",
+      "publishedAt": "2024-11-03T00:00:00Z"
+    }
+  ]
+}

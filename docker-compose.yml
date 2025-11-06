@@ -1,0 +1,74 @@
+version: '3.8'
+
+services:
+  # Chatbot Platform API
+  chatbot-platform:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chatbot-platform
+    ports:
+      - "5101:80"
+      - "5102:443"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DefaultConnection=Server=mssql;Database=ChatbotPlatform;User Id=sa;Password=YourStrong!Passw0rd;TrustServerCertificate=True;
+      - LlmSettings__Llama3__BaseUrl=http://ollama:11434
+      - ChatbotMode=Real
+    depends_on:
+      - mssql
+      - ollama
+    networks:
+      - chatbot-network
+    restart: unless-stopped
+
+  # Microsoft SQL Server
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: chatbot-mssql
+    ports:
+      - "1433:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong!Passw0rd
+      - MSSQL_PID=Developer
+    volumes:
+      - mssql-data:/var/opt/mssql
+    networks:
+      - chatbot-network
+    restart: unless-stopped
+    healthcheck:
+      test: /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P YourStrong!Passw0rd -Q "SELECT 1" -C || exit 1
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  # Ollama for LLM (Llama3)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: chatbot-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    networks:
+      - chatbot-network
+    restart: unless-stopped
+    # GPU support (optional - uncomment if you have NVIDIA GPU)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+networks:
+  chatbot-network:
+    driver: bridge
+
+volumes:
+  mssql-data:
+  ollama-data:
